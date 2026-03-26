@@ -1,0 +1,5 @@
+{
+  "name": "Picolite Service Management",
+  "description": "PWA Service Management System for Picolite",
+  "requestFramePermissions": ["geolocation"]
+}
